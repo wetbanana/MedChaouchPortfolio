@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Mohamed Chaouch — Resume</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Resume / CV of Mohamed Chaouch — Full-Stack Web Developer, Blockchain & SaaS Specialist" />
+  <link rel="icon" href="assets/images/favicon.png" />
+  <style>
+    :root {
+      --accent: #2563eb;
+      --accent-light: #3b82f6;
+      --text: #0f172a;
+      --text-light: #475569;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    }
+    
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    
+    body { 
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; 
+      line-height: 1.6; 
+      margin: 0; 
+      padding: 32px; 
+      color: var(--text); 
+      background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+      min-height: 100vh;
+    }
+    
+    main { 
+      max-width: 1000px; 
+      margin: 0 auto; 
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 48px;
+      box-shadow: var(--shadow-lg);
+    }
+    
+    /* Header Styling */
+    header {
+      text-align: center;
+      padding-bottom: 32px;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 40px;
+    }
+    
+    h1 { 
+      font-size: 36px; 
+      font-weight: 700;
+      margin: 0 0 12px 0;
+      background: linear-gradient(135deg, var(--accent) 0%, #7c3aed 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .lead { 
+      font-size: 18px;
+      font-weight: 500; 
+      color: var(--text-light);
+      margin-bottom: 20px;
+    }
+    
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      font-size: 14px;
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      background: var(--bg);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    
+    .contact a { 
+      color: var(--accent); 
+      text-decoration: none; 
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+    .contact a:hover { 
+      color: var(--accent-light);
+    }
+    
+    /* Section Styling */
+    h2 { 
+      font-size: 24px; 
+      font-weight: 600;
+      color: var(--text);
+      margin: 48px 0 24px 0;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--accent);
+      position: relative;
+    }
+    
+    h2::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 60px;
+      height: 2px;
+      background: var(--accent-light);
+    }
+    
+    .section { 
+      margin-bottom: 32px; 
+    }
+    
+    /* Skills Tags */
+    .meta { 
+      color: var(--text); 
+      font-weight: 600; 
+      font-size: 16px;
+      margin: 24px 0 12px 0;
+    }
+    
+    .tag { 
+      display: inline-block; 
+      padding: 6px 14px; 
+      background: linear-gradient(135deg, var(--bg) 0%, #e2e8f0 100%);
+      border: 1px solid var(--border); 
+      border-radius: 20px; 
+      margin: 4px 8px 4px 0; 
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text);
+      transition: all 0.2s ease;
+    }
+    
+    .tag:hover {
+      background: var(--accent);
+      color: white;
+      transform: translateY(-1px);
+      box-shadow: var(--shadow);
+    }
+    
+    /* Experience Cards */
+    .experience-item {
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 24px;
+      margin: 20px 0;
+      border-left: 4px solid var(--accent);
+      box-shadow: var(--shadow);
+      transition: all 0.2s ease;
+    }
+    
+    .experience-item:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .experience-item .meta {
+      color: var(--accent);
+      font-size: 18px;
+      margin: 0 0 8px 0;
+    }
+    
+    .experience-item em {
+      color: var(--muted);
+      font-style: normal;
+      font-weight: 500;
+      font-size: 14px;
+    }
+    
+    ul { 
+      margin: 16px 0;
+      padding-left: 20px;
+    }
+    
+    li { 
+      margin: 8px 0; 
+      line-height: 1.6;
+      color: var(--text-light);
+    }
+    
+    .break { height: 20px; }
+    
+    /* Gallery */
+    .grid { 
+      display: grid; 
+      gap: 20px; 
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+      margin: 24px 0;
+    }
+    
+    figure { 
+      margin: 0; 
+      background: var(--card-bg);
+      border-radius: 12px; 
+      padding: 16px; 
+      box-shadow: var(--shadow);
+      transition: all 0.2s ease;
+    }
+    
+    figure:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+    
+    figure img { 
+      width: 100%; 
+      height: auto; 
+      display: block; 
+      border-radius: 8px; 
+      cursor: zoom-in; 
+    }
+    
+    figcaption { 
+      font-size: 14px; 
+      color: var(--muted); 
+      margin-top: 12px;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    /* Carousel */
+    .carousel-container {
+      position: relative;
+      max-width: 100%;
+      margin: 24px 0;
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .carousel-wrapper {
+      overflow: hidden;
+      border-radius: 12px;
+      position: relative;
+    }
+    
+    .carousel-track {
+      display: flex;
+      transition: transform 0.5s ease;
+    }
+    
+    .carousel-slide {
+      min-width: 100%;
+      position: relative;
+    }
+    
+    .carousel-slide img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      border-radius: 8px;
+      cursor: zoom-in;
+    }
+    
+    .carousel-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 100%);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-weight: 500;
+      border-radius: 0 0 8px 8px;
+    }
+    
+    .carousel-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.5);
+      color: white;
+      border: none;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      transition: all 0.2s ease;
+      z-index: 10;
+    }
+    
+    .carousel-nav:hover {
+      background: rgba(0,0,0,0.8);
+      transform: translateY(-50%) scale(1.1);
+    }
+    
+    .carousel-prev {
+      left: 15px;
+    }
+    
+    .carousel-next {
+      right: 15px;
+    }
+    
+    .carousel-indicators {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    
+    .carousel-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--border);
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    
+    .carousel-dot.active {
+      background: var(--accent);
+      transform: scale(1.2);
+    }
+    
+    .carousel-counter {
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 12px;
+    }
+
+    /* Lightbox */
+    .lightbox-overlay { 
+      position: fixed; 
+      inset: 0; 
+      background: rgba(0,0,0,0.9); 
+      display: none; 
+      align-items: center; 
+      justify-content: center; 
+      z-index: 9999; 
+      padding: 20px;
+      backdrop-filter: blur(4px);
+    }
+    .lightbox-overlay.open { display: flex; }
+    .lightbox-img { 
+      max-width: 95vw; 
+      max-height: 95vh; 
+      border-radius: 12px; 
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    }
+    .lightbox-close { 
+      position: fixed; 
+      top: 24px; 
+      right: 24px; 
+      color: #fff; 
+      font-size: 32px; 
+      cursor: pointer; 
+      line-height: 1;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(0,0,0,0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease;
+    }
+    
+    .lightbox-close:hover {
+      background: rgba(0,0,0,0.8);
+    }
+    
+    /* Lightbox Navigation */
+    .lightbox-nav {
+      position: fixed;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.5);
+      color: white;
+      border: none;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      transition: all 0.2s ease;
+      z-index: 10001;
+    }
+    
+    .lightbox-nav:hover {
+      background: rgba(0,0,0,0.8);
+      transform: translateY(-50%) scale(1.1);
+    }
+    
+    .lightbox-prev {
+      left: 24px;
+    }
+    
+    .lightbox-next {
+      right: 24px;
+    }
+    
+    .lightbox-counter {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0,0,0,0.7);
+      color: white;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 14px;
+      z-index: 10001;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      body { padding: 16px; }
+      main { padding: 24px; }
+      h1 { font-size: 28px; }
+      .contact { flex-direction: column; align-items: center; }
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      body { margin: 0.5in; background: white; }
+      main { box-shadow: none; }
+      .no-print { display: none !important; }
+      a[href]:after { content: ""; }
+      .tag:hover { transform: none; }
+      .experience-item:hover { transform: none; }
+      figure:hover { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- Header -->
+    <header>
+      <h1>Mohamed Chaouch</h1>
+      <div class="lead">Full-Stack Web Developer | Blockchain & SaaS Specialist | AI & Multimedia Practitioner</div>
+      <div class="contact">
+        <div class="contact-item">📧 Email: <a href="mailto:etekoo@gmail.com">etekoo@gmail.com</a></div>
+        <div class="contact-item">📱 Phone: <a href="tel:+21626612003">+216 26612003</a></div>
+        <div class="contact-item">🌐 Portfolio: <a href="https://lavatech.tn" target="_blank" rel="noreferrer">lavatech.tn</a></div>
+        <div class="contact-item">GitHub: <a href="https://github.com/wetbanana" target="_blank" rel="noreferrer">wetbanana</a></div>
+      </div>
+    </header>
+
+    <div class="break"></div>
+
+    <!-- Professional Summary -->
+    <section class="section">
+      <h2>Professional Summary</h2>
+      <p>
+        Full-stack developer and entrepreneur with 16+ years of experience across web development, CMS platforms, SaaS, blockchain, AI/ML,
+        and multimedia production. Strong background in building scalable applications, managing teams, and deploying secure, high-performance
+        platforms. Experienced in cloud infrastructure, VPS/RDP usage, Linux systems, and modern frontend/backend frameworks.
+      </p>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section">
+      <h2>Technical Skills</h2>
+
+      <p class="meta">Web Development:</p>
+      <p>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">React</span>
+        <span class="tag">Next.js</span>
+        <span class="tag">Node.js</span>
+        <span class="tag">PHP</span>
+        <span class="tag">Python</span>
+        <span class="tag">Flask</span>
+      </p>
+
+      <p class="meta">CMS &amp; E-commerce:</p>
+      <p>
+        <span class="tag">WordPress</span>
+        <span class="tag">Joomla</span>
+        <span class="tag">Drupal</span>
+        <span class="tag">DLE CMS</span>
+        <span class="tag">WooCommerce</span>
+        <span class="tag">TemplateShares CMS</span>
+      </p>
+
+      <p class="meta">Blockchain &amp; Crypto:</p>
+      <p>
+        <span class="tag">Solidity</span>
+        <span class="tag">Ethereum Token Dev</span>
+        <span class="tag">Bitcoin Core</span>
+        <span class="tag">Ethereum Core</span>
+        <span class="tag">Crypto Payment Gateways</span>
+      </p>
+
+      <p class="meta">Databases:</p>
+      <p>
+        <span class="tag">MySQL</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">Supabase</span>
+      </p>
+
+      <p class="meta">AI / Generative Models (Late 2024 – Present):</p>
+      <p>
+        <span class="tag">Hugging Face</span>
+        <span class="tag">ComfyUI</span>
+        <span class="tag">A1111</span>
+        <span class="tag">ForgeUI</span>
+        <span class="tag">SDXL</span>
+        <span class="tag">SD</span>
+        <span class="tag">Flux</span>
+        <span class="tag">Flux Kontext</span>
+        <span class="tag">WAN</span>
+        <span class="tag">LoRA (usage & training)</span>
+        <span class="tag">FlashAttention</span>
+        <span class="tag">Triton</span>
+        <span class="tag">SageAttention</span>
+        <span class="tag">GPU cloud (MassedCompute, RunPod)</span>
+      </p>
+
+      <p class="meta">Web &amp; Cloud Infrastructure:</p>
+      <p>
+        <span class="tag">VPS</span>
+        <span class="tag">RDP</span>
+        <span class="tag">Dedicated Servers (Hetzner, RackCloud)</span>
+        <span class="tag">Domain/DNS</span>
+        <span class="tag">Linux</span>
+      </p>
+
+      <p class="meta">Hardware &amp; Systems:</p>
+      <p>
+        <span class="tag">PC Building</span>
+        <span class="tag">System Diagnostics</span>
+        <span class="tag">Optimization</span>
+      </p>
+
+      <p class="meta">Automation &amp; Tools:</p>
+      <p>
+        <span class="tag">Selenium</span>
+        <span class="tag">Git</span>
+        <span class="tag">Docker</span>
+        <span class="tag">Virtualmin/Webmin</span>
+        <span class="tag">Chrome/Chromium Extensions</span>
+      </p>
+
+      <p class="meta">Design &amp; Multimedia:</p>
+      <p>
+        <span class="tag">Web Graphics</span>
+        <span class="tag">Photography</span>
+        <span class="tag">Videography</span>
+        <span class="tag">Adobe Premiere</span>
+        <span class="tag">After Effects</span>
+        <span class="tag">Lighting/Audio</span>
+      </p>
+
+      <p class="meta">Payments &amp; SaaS:</p>
+      <p>
+        <span class="tag">Stripe</span>
+        <span class="tag">PayPal</span>
+        <span class="tag">Subscription Platforms</span>
+        <span class="tag">Custom Gateways</span>
+      </p>
+
+      <p class="meta">Other:</p>
+      <p>
+        <span class="tag">Affiliate Marketing</span>
+        <span class="tag">CPA</span>
+        <span class="tag">Dropshipping</span>
+        <span class="tag">Digital Product Retailing</span>
+      </p>
+    </section>
+
+    <!-- Professional Experience -->
+    <section class="section">
+      <h2>Professional Experience</h2>
+
+      <div class="experience-item">
+        <p class="meta">Freelance Web &amp; Media Specialist – TemplateShares / Torrent CMS</p>
+        <p><em>2009 – 2012</em></p>
+        <ul>
+          <li>Recording, encoding, and uploading media for international and Arabic torrent websites using seedboxes.</li>
+          <li>Worked with Joomla, Drupal, and WordPress.</li>
+          <li>Early exposure to Android rooting and customization (2011–2012).</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Forex Trader</p>
+        <p><em>2014</em></p>
+        <ul>
+          <li>Competed in regional contests, winning a $100 InstaForex competition.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Independent Learning &amp; Entrepreneurial Activities</p>
+        <p><em>Late 2014 – Mid 2016</em></p>
+        <ul>
+          <li>Developed English skills from beginner to fluent.</li>
+          <li>Monetized online gaming by selling in‑game resources.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Freelance Web &amp; Graphic Designer</p>
+        <p><em>2017</em></p>
+        <ul>
+          <li>Designed digital and web graphics for branding, websites, and social media.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Crypto Mining &amp; Trading Projects</p>
+        <p><em>2019</em></p>
+        <ul>
+          <li>Operated small‑scale cryptocurrency mining and trading activities.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Affiliate &amp; CPA Marketing</p>
+        <p><em>2019</em></p>
+        <ul>
+          <li>Ran affiliate and CPA campaigns with focus on conversion tracking and traffic growth.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Project Manager – HurryUpAirdrops Web App</p>
+        <p><em>Late 2019</em></p>
+        <ul>
+          <li>Developed the web app with PHP Laravel (backend, authentication, admin panel, CRUD).</li>
+          <li>Hired and managed international freelancers to build a blockchain airdrop web app.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Freelance Project Manager &amp; Web Developer</p>
+        <p><em>2020 – 2023</em></p>
+        <ul>
+          <li>Managed Selenium automation bots, Chromium extensions, and a Next.js price comparator.</li>
+          <li>Delivered digital products &amp; gift cards platforms.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Founder &amp; Lead Developer – Giftazer (Crypto Digital Products Platform)</p>
+        <p><em>2020 – 2023</em></p>
+        <ul>
+          <li>Developed full-stack Laravel 8 application with multi-currency digital gift card marketplace supporting both fiat and cryptocurrency payments.</li>
+          <li>Built comprehensive inventory management system with product variations, regional pricing, and category hierarchies using Eloquent ORM and MySQL.</li>
+          <li>Implemented crypto payment gateway integration supporting Bitcoin Core, Ethereum, and multiple altcoins with real-time price conversion.</li>
+          <li>Designed admin panel with role-based authentication, product CRUD operations, and automated inventory tracking.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Founder &amp; Web Developer – Lavatech (Electronics Store) - <a href="https://lavatech.tn" target="_blank" rel="noreferrer">lavatech.tn</a></p>
+        <p><em>2022 – 2024</em></p>
+        <ul>
+          <li>Built WordPress e‑commerce site; managed store renovation, design, and operations.</li>
+          <li>Created high‑quality content using Canon EOS R, Nanlite neon bars, DJI mics, Premiere & After Effects.</li>
+          <li>Optimized UX/UI and responsive design.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Dropshipping Entrepreneur</p>
+        <p><em>End of 2024 – Present</em></p>
+        <ul>
+          <li>Created and managed multiple dropshipping stores with integrated suppliers, logistics, and payments.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Freelance Web Developer – DLE CMS Projects</p>
+        <p><em>2025</em></p>
+        <ul>
+          <li>Configured VPS with Virtualmin/Webmin; customized templates/translations; full site deployments (e.g., hdparadise.club).</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Freelance Web Developer – VPS &amp; WordPress Deployment</p>
+        <p><em>2025</em></p>
+        <ul>
+          <li>Provisioned VPS from scratch; installed WordPress; configured themes/plugins; launched production websites.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">Lead Developer – ROM Paradise</p>
+        <p><em>2025</em></p>
+        <ul>
+          <li>Developed modern web application with Next.js, Supabase, and Node.js backend. Implemented centralized DAL, secure role-based admin APIs, and public-safe readers.</li>
+          <li>Built comprehensive gaming platform with ISR + tag-based caching, RAWG data enrichment, and Zod validation. UI crafted with Tailwind CSS and NextUI components.</li>
+          <li>Live at <a href="https://romparadise.club" target="_blank" rel="noreferrer">romparadise.club</a></li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <p class="meta">WebConvo – Conversion Files Platform</p>
+        <p><em>August 2025 – Ongoing</em></p>
+        <ul>
+          <li>Building a scalable file conversion platform with queue-based workers and API orchestration.</li>
+          <li>Implemented microservices in Python <strong>Flask</strong> for CPU/GPU tasks; integrated with Node/TypeScript APIs.</li>
+          <li>Emphasis on performance, security, observability, and cost‑efficient autoscaling.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Highlighted Projects -->
+    <section class="section">
+      <h2>Highlighted Projects</h2>
+
+      <p class="meta">WebConvo (2025 - Ongoing) - File Conversion Platform</p>
+      <ul>
+        <li>Scalable file conversion web application built with Python Flask backend and modern frontend. Features queue-based workers, API orchestration, and microservices architecture for CPU/GPU tasks.</li>
+        <li>Emphasis on performance, security, observability, and cost-efficient autoscaling.</li>
+      </ul>
+
+      <p class="meta">ROM Paradise (2025) - <a href="https://romparadise.club" target="_blank" rel="noreferrer">romparadise.club</a></p>
+      <ul>
+        <li>Modern web app with Next.js, Supabase, Node.js. Centralized DAL, secure role‑based admin APIs, public‑safe readers, ISR + tag‑based caching, RAWG data enrichment, Zod validation.</li>
+        <li>UI built with Tailwind + NextUI.</li>
+      </ul>
+
+
+      <p class="meta">Giftazer (2020–2023) - Crypto Digital Products Platform</p>
+      <ul>
+        <li>Laravel 8 digital gift card marketplace with multi-currency support (fiat + cryptocurrency). Built comprehensive inventory management system with product variations, regional pricing, and category hierarchies using Eloquent ORM and MySQL.</li>
+        <li>Implemented crypto payment gateway integration supporting Bitcoin Core, Ethereum, and multiple altcoins with real-time price conversion and admin panel with role-based authentication.</li>
+      </ul>
+
+      <p class="meta">Lavatech (2022–2024) - <a href="https://lavatech.tn" target="_blank" rel="noreferrer">lavatech.tn</a></p>
+      <ul>
+        <li>Personal electronics retail store with custom-built WooCommerce WordPress website. Developed complete e-commerce solution including product management, payment integration, and responsive design. Combined web development with professional content production and digital marketing strategies.</li>
+      </ul>
+
+      <p class="meta">HurryUpAirdrops Web App (2019)</p>
+      <ul>
+        <li>Full-stack blockchain web application developed with Laravel framework and PHP backend. Built comprehensive airdrop management system with robust database architecture and user management, while coordinating with international development team.</li>
+      </ul>
+
+      <p class="meta">Automation Tools</p>
+      <ul>
+        <li>Selenium bots, Chromium extensions, Next.js price comparator web app.</li>
+      </ul>
+    </section>
+
+    <!-- Languages -->
+    <section class="section">
+      <h2>Languages</h2>
+      <ul>
+        <li>Arabic (Native)</li>
+        <li>French (Professional)</li>
+        <li>English (Fluent)</li>
+      </ul>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section">
+      <h2>Gallery</h2>
+      
+      <h3>WebConvo - File Conversion Platform (2025)</h3>
+      <p class="muted">Screenshots from the WebConvo file conversion platform built with Python Flask.</p>
+      
+      <div class="carousel-container">
+        <div class="carousel-wrapper">
+          <div class="carousel-track" id="webconvo-carousel">
+            <div class="carousel-slide">
+              <img src="assets/images/webconvo/webconvo1.png" alt="WebConvo platform screenshot 1" />
+              <div class="carousel-caption">WebConvo Platform — Interface Screenshot 1</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/webconvo/webconvo2.png" alt="WebConvo platform screenshot 2" />
+              <div class="carousel-caption">WebConvo Platform — Interface Screenshot 2</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/webconvo/webconvo3.png" alt="WebConvo platform screenshot 3" />
+              <div class="carousel-caption">WebConvo Platform — Interface Screenshot 3</div>
+            </div>
+          </div>
+          
+          <button class="carousel-nav carousel-prev" id="webconvo-prev">‹</button>
+          <button class="carousel-nav carousel-next" id="webconvo-next">›</button>
+        </div>
+        
+        <div class="carousel-indicators" id="webconvo-indicators">
+          <button class="carousel-dot active"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+        </div>
+        
+        <div class="carousel-counter">
+          <span id="webconvo-current">1</span> / <span id="webconvo-total">3</span>
+        </div>
+      </div>
+
+      <h3>ROM Paradise (2025)</h3>
+      <p class="muted">Screenshots from ROM Paradise web application built with Next.js and Supabase.</p>
+      
+      <div class="carousel-container">
+        <div class="carousel-wrapper">
+          <div class="carousel-track" id="romparadise-carousel">
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise-1.png" alt="ROM Paradise homepage" />
+              <div class="carousel-caption">Homepage with Featured ROMs</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise-2.png" alt="ROM Paradise ROMs listing" />
+              <div class="carousel-caption">ROMs Catalog with Advanced Filtering</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise-3.png" alt="ROM Paradise individual ROM page" />
+              <div class="carousel-caption">Individual ROM Detail Page (Resident Evil Zero)</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise-5.png" alt="ROM Paradise homepage variant" />
+              <div class="carousel-caption">Homepage - Popular ROMs Section</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise-7.png" alt="ROM Paradise admin blog editing" />
+              <div class="carousel-caption">Admin Blog Post Editor</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise-8.png" alt="ROM Paradise admin regional versions" />
+              <div class="carousel-caption">Admin Regional Versions Management</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise-9.png" alt="ROM Paradise admin ROM editing" />
+              <div class="carousel-caption">Admin ROM Editing Interface</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise-10.png" alt="ROM Paradise admin upload" />
+              <div class="carousel-caption">Admin ROM Upload System</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise/rom1.png" alt="ROM Paradise screenshot rom1" />
+              <div class="carousel-caption">ROM Paradise — Screenshot 1</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise/rom2.png" alt="ROM Paradise screenshot rom2" />
+              <div class="carousel-caption">ROM Paradise — Screenshot 2</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise/rom3.png" alt="ROM Paradise screenshot rom3" />
+              <div class="carousel-caption">ROM Paradise — Screenshot 3</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise/rom4.png" alt="ROM Paradise screenshot rom4" />
+              <div class="carousel-caption">ROM Paradise — Screenshot 4</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise/rom5.png" alt="ROM Paradise screenshot rom5" />
+              <div class="carousel-caption">ROM Paradise — Screenshot 5</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise/rom6.png" alt="ROM Paradise screenshot rom6" />
+              <div class="carousel-caption">ROM Paradise — Screenshot 6</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise/rom7.png" alt="ROM Paradise screenshot rom7" />
+              <div class="carousel-caption">ROM Paradise — Screenshot 7</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise/rom8.png" alt="ROM Paradise screenshot rom8" />
+              <div class="carousel-caption">ROM Paradise — Screenshot 8</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/romparadise/rom9.png" alt="ROM Paradise screenshot rom9" />
+              <div class="carousel-caption">ROM Paradise — Screenshot 9</div>
+            </div>
+          </div>
+          
+          <button class="carousel-nav carousel-prev" id="romparadise-prev">‹</button>
+          <button class="carousel-nav carousel-next" id="romparadise-next">›</button>
+        </div>
+        
+        <div class="carousel-indicators" id="romparadise-indicators">
+          <button class="carousel-dot active"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+        </div>
+        
+        <div class="carousel-counter">
+          <span id="romparadise-current">1</span> / <span id="romparadise-total">17</span>
+        </div>
+      </div>
+
+      <h3>Lavatech - Electronics Store (2022)</h3>
+      <p class="muted">Screenshots from the Lavatech WooCommerce WordPress e-commerce website.</p>
+      
+      <div class="carousel-container">
+        <div class="carousel-wrapper">
+          <div class="carousel-track" id="lavatech-carousel">
+            <div class="carousel-slide">
+              <img src="assets/images/lavatech-1.png" alt="Lavatech.tn website homepage" />
+              <div class="carousel-caption">Lavatech — Homepage with Product Categories</div>
+            </div>
+          </div>
+          
+          <button class="carousel-nav carousel-prev" id="lavatech-prev">‹</button>
+          <button class="carousel-nav carousel-next" id="lavatech-next">›</button>
+        </div>
+        
+        <div class="carousel-indicators" id="lavatech-indicators">
+          <button class="carousel-dot active"></button>
+        </div>
+        
+        <div class="carousel-counter">
+          <span id="lavatech-current">1</span> / <span id="lavatech-total">1</span>
+        </div>
+      </div>
+
+      <h3>Giftazer (2020)</h3>
+      <p class="muted">Screens from the Digital Gift Card Platform and proofs.</p>
+      
+      <div class="carousel-container">
+        <div class="carousel-wrapper">
+          <div class="carousel-track" id="giftazer-carousel">
+            <div class="carousel-slide">
+              <img src="assets/images/giftazer/1.jpg" alt="Giftazer platform screenshot 1" />
+              <div class="carousel-caption">Giftazer Platform — Screenshot 1</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/giftazer/2.jpg" alt="Giftazer platform screenshot 2" />
+              <div class="carousel-caption">Giftazer Platform — Screenshot 2</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/giftazer/3.png" alt="Giftazer platform screenshot 3" />
+              <div class="carousel-caption">Giftazer Platform — Screenshot 3</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/giftazer/4.png" alt="Giftazer platform screenshot 4" />
+              <div class="carousel-caption">Giftazer Platform — Screenshot 4</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/giftazer/5.png" alt="Giftazer platform screenshot 5" />
+              <div class="carousel-caption">Giftazer Platform — Screenshot 5</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/giftazer/6.png" alt="Giftazer platform screenshot 6" />
+              <div class="carousel-caption">Giftazer Platform — Screenshot 6</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/giftazer/7.png" alt="Giftazer platform screenshot 7" />
+              <div class="carousel-caption">Giftazer Platform — Screenshot 7</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/giftazer/8.png" alt="Giftazer platform screenshot 8" />
+              <div class="carousel-caption">Giftazer Platform — Screenshot 8</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/giftazer/9.png" alt="Giftazer platform screenshot 9" />
+              <div class="carousel-caption">Giftazer Platform — Screenshot 9</div>
+            </div>
+          </div>
+          
+          <button class="carousel-nav carousel-prev" id="giftazer-prev">‹</button>
+          <button class="carousel-nav carousel-next" id="giftazer-next">›</button>
+        </div>
+        
+        <div class="carousel-indicators" id="giftazer-indicators">
+          <button class="carousel-dot active"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+        </div>
+        
+        <div class="carousel-counter">
+          <span id="giftazer-current">1</span> / <span id="giftazer-total">9</span>
+        </div>
+      </div>
+
+      <h3>HurryUpAirdrops (2019)</h3>
+      <p class="muted">Screens from the HurryUpAirdrops platform and proof of project.</p>
+      
+      <div class="carousel-container">
+        <div class="carousel-wrapper">
+          <div class="carousel-track" id="hurryup-carousel">
+            <div class="carousel-slide">
+              <img src="assets/images/ecommerce-1.png" alt="Platform e-commerce screenshot 1" />
+              <div class="carousel-caption">Platform E-commerce — Screenshot 1</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/ecommerce-2.png" alt="Platform e-commerce screenshot 2" />
+              <div class="carousel-caption">Platform E-commerce — Screenshot 2</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/proof-1.png" alt="Proof of project 1" />
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/proof-2.png" alt="Proof of project 2" />
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/proof-3.jpg" alt="Proof of project 3" />
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/proof-4.jpg" alt="Proof of project 4" />
+            </div>
+          </div>
+          
+          <button class="carousel-nav carousel-prev" id="hurryup-prev">‹</button>
+          <button class="carousel-nav carousel-next" id="hurryup-next">›</button>
+        </div>
+        
+        <div class="carousel-indicators" id="hurryup-indicators">
+          <button class="carousel-dot active"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+        </div>
+        
+        <div class="carousel-counter">
+          <span id="hurryup-current">1</span> / <span id="hurryup-total">6</span>
+        </div>
+      </div>
+
+
+    </section>
+
+    <footer class="section muted">
+    </footer>
+  </main>
+
+  <!-- Lightbox markup -->
+  <div class="lightbox-overlay" id="lightbox" aria-modal="true" role="dialog" aria-hidden="true">
+    <span class="lightbox-close" id="lightboxClose" aria-label="Close">×</span>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+    <img class="lightbox-img" id="lightboxImg" alt="Expanded image" />
+    <div class="lightbox-counter" id="lightboxCounter">1 / 1</div>
+  </div>
+
+  <script>
+    // Last updated date element was removed
+
+    // Enhanced lightbox with carousel navigation
+    const overlay = document.getElementById('lightbox');
+    const imgEl = document.getElementById('lightboxImg');
+    const closeEl = document.getElementById('lightboxClose');
+    const lightboxPrev = document.getElementById('lightboxPrev');
+    const lightboxNext = document.getElementById('lightboxNext');
+    const lightboxCounter = document.getElementById('lightboxCounter');
+    
+    let currentLightboxImages = [];
+    let currentLightboxIndex = 0;
+    let currentCarouselName = '';
+
+    function getCarouselImages(carouselName) {
+      const carousel = document.getElementById(carouselName + '-carousel');
+      if (!carousel) return [];
+      
+      const images = carousel.querySelectorAll('img');
+      return Array.from(images).map(img => ({
+        src: img.getAttribute('src'),
+        alt: img.getAttribute('alt') || '',
+        caption: img.nextElementSibling ? img.nextElementSibling.textContent : ''
+      }));
+    }
+
+    function updateLightboxImage() {
+      if (currentLightboxImages.length === 0) return;
+      
+      const currentImage = currentLightboxImages[currentLightboxIndex];
+      imgEl.src = currentImage.src;
+      imgEl.alt = currentImage.alt;
+      lightboxCounter.textContent = `${currentLightboxIndex + 1} / ${currentLightboxImages.length}`;
+      
+      // Show/hide navigation based on image count
+      const showNav = currentLightboxImages.length > 1;
+      lightboxPrev.style.display = showNav ? 'flex' : 'none';
+      lightboxNext.style.display = showNav ? 'flex' : 'none';
+      lightboxCounter.style.display = showNav ? 'block' : 'none';
+    }
+
+    function openLightbox(src, alt, carouselName = '') {
+      if (carouselName) {
+        currentCarouselName = carouselName;
+        currentLightboxImages = getCarouselImages(carouselName);
+        currentLightboxIndex = currentLightboxImages.findIndex(img => img.src === src);
+        if (currentLightboxIndex === -1) currentLightboxIndex = 0;
+      } else {
+        // Fallback for single image
+        currentLightboxImages = [{ src, alt: alt || '', caption: '' }];
+        currentLightboxIndex = 0;
+        currentCarouselName = '';
+      }
+      
+      updateLightboxImage();
+      overlay.classList.add('open');
+      overlay.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      overlay.classList.remove('open');
+      overlay.setAttribute('aria-hidden', 'true');
+      imgEl.src = '';
+      document.body.style.overflow = '';
+      currentLightboxImages = [];
+      currentLightboxIndex = 0;
+      currentCarouselName = '';
+    }
+    
+    function nextLightboxImage() {
+      if (currentLightboxImages.length <= 1) return;
+      currentLightboxIndex = (currentLightboxIndex + 1) % currentLightboxImages.length;
+      updateLightboxImage();
+    }
+    
+    function prevLightboxImage() {
+      if (currentLightboxImages.length <= 1) return;
+      currentLightboxIndex = (currentLightboxIndex - 1 + currentLightboxImages.length) % currentLightboxImages.length;
+      updateLightboxImage();
+    }
+
+    // Add click listeners to all carousel sections
+    const carouselIds = ['webconvo-carousel', 'romparadise-carousel', 'lavatech-carousel', 'giftazer-carousel', 'hurryup-carousel'];
+    const carouselNames = ['webconvo', 'romparadise', 'lavatech', 'giftazer', 'hurryup'];
+    
+    // Add click listeners to carousel images
+    carouselIds.forEach((carouselId, index) => {
+      const carousel = document.getElementById(carouselId);
+      if (carousel) {
+        carousel.addEventListener('click', (e) => {
+          const target = e.target;
+          if (target && target.tagName === 'IMG' && !target.closest('.carousel-nav')) {
+            const carouselName = carouselNames[index];
+            openLightbox(target.getAttribute('src'), target.getAttribute('alt'), carouselName);
+          }
+        });
+      }
+    });
+
+    // Lightbox event listeners
+    overlay.addEventListener('click', (e) => {
+      if (e.target === overlay || e.target === closeEl) {
+        closeLightbox();
+      }
+    });
+    
+    lightboxPrev.addEventListener('click', (e) => {
+      e.stopPropagation();
+      prevLightboxImage();
+    });
+    
+    lightboxNext.addEventListener('click', (e) => {
+      e.stopPropagation();
+      nextLightboxImage();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' || e.key === 'Esc') {
+        closeLightbox();
+      } else if (overlay.classList.contains('open')) {
+        // Lightbox is open, handle navigation
+        if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          prevLightboxImage();
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          nextLightboxImage();
+        }
+      }
+    });
+
+    // Universal Carousel functionality
+    function initCarousel(carouselName) {
+      const track = document.getElementById(carouselName + '-carousel');
+      const indicators = document.querySelectorAll('#' + carouselName + '-indicators .carousel-dot');
+      const currentSpan = document.getElementById(carouselName + '-current');
+      const prevBtn = document.getElementById(carouselName + '-prev');
+      const nextBtn = document.getElementById(carouselName + '-next');
+      
+      if (!track || !indicators.length || !currentSpan || !prevBtn || !nextBtn) {
+        return;
+      }
+      
+      let currentSlide = 0;
+      const totalSlides = indicators.length;
+      
+      function updateCarousel() {
+        // Move track
+        const translateX = -currentSlide * 100;
+        track.style.transform = `translateX(${translateX}%)`;
+        
+        // Update indicators
+        indicators.forEach((dot, index) => {
+          dot.classList.toggle('active', index === currentSlide);
+        });
+        
+        // Update counter
+        currentSpan.textContent = currentSlide + 1;
+      }
+      
+      function nextSlide() {
+        currentSlide = (currentSlide + 1) % totalSlides;
+        updateCarousel();
+      }
+      
+      function prevSlide() {
+        currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+        updateCarousel();
+      }
+      
+      function goToSlide(index) {
+        currentSlide = index;
+        updateCarousel();
+      }
+      
+      // Event listeners
+      nextBtn.addEventListener('click', nextSlide);
+      prevBtn.addEventListener('click', prevSlide);
+      
+      indicators.forEach((dot, index) => {
+        dot.addEventListener('click', () => goToSlide(index));
+      });
+      
+      // Keyboard navigation (only when carousel container is focused)
+      const carouselContainer = track.closest('.carousel-container');
+      if (carouselContainer) {
+        carouselContainer.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            prevSlide();
+          } else if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            nextSlide();
+          }
+        });
+        
+        // Make container focusable for keyboard navigation
+        carouselContainer.setAttribute('tabindex', '0');
+      }
+      
+      // Touch/swipe support for mobile
+      let startX = 0;
+      let endX = 0;
+      
+      track.addEventListener('touchstart', (e) => {
+        startX = e.touches[0].clientX;
+      });
+      
+      track.addEventListener('touchend', (e) => {
+        endX = e.changedTouches[0].clientX;
+        const diff = startX - endX;
+        
+        if (Math.abs(diff) > 50) { // Minimum swipe distance
+          if (diff > 0) {
+            nextSlide(); // Swipe left
+          } else {
+            prevSlide(); // Swipe right
+          }
+        }
+      });
+      
+      // Auto-advance (optional, commented out by default)
+      // setInterval(nextSlide, 5000);
+    }
+    
+    // Initialize all carousels when DOM is ready
+    function initAllCarousels() {
+      const carouselNames = ['webconvo', 'romparadise', 'lavatech', 'giftazer', 'hurryup'];
+      carouselNames.forEach(name => initCarousel(name));
+    }
+    
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initAllCarousels);
+    } else {
+      initAllCarousels();
+    }
+  </script>
+</body>
+</html>
